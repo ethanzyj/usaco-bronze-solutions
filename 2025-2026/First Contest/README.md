@@ -1,4 +1,4 @@
-USACO 2026 First Contest, Bronze
+USACO 2025-2026 First Contest, Bronze
 
 
 1 Chip Exchange
