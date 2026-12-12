@@ -1,2 +1,5 @@
-# usaco-bronze-solutions
-Original C++17 solutions and explanations for USACO Bronze problems, 2013 onward.
+# USACO Bronze Solutions
+
+A collection of C++17 solutions to USACO Bronze problems from 2013 onward.
+
+Solutions will be added over time.
